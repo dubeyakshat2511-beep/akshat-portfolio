@@ -13,6 +13,7 @@ import {
   ArrowUpRight,
   Layers,
   MapPin,
+  User,
 } from 'lucide-react';
 
 type Category = 'All' | 'AI Systems' | 'C++ / Systems';
@@ -43,7 +44,19 @@ const PORTFOLIO_DATA = {
     handle: 'itsmedhokla11',
     headline: 'Software Engineer — AI Systems & Backend',
     location: 'Kanpur, Uttar Pradesh, India',
-    bio: 'B.Tech CSE (’28) building low-latency Modern C++ (C++20/23) systems, Python/FastAPI backends, edge computer vision monitors, and full-stack Generative AI applications.',
+    email: 'dubeyakshat2511@gmail.com',
+    bio: 'B.Tech CSE (’28) undergraduate building low-latency Modern C++ (C++20/23) systems, Python/FastAPI backends, edge computer vision monitors, and full-stack Generative AI applications.',
+    aboutParagraphs: [
+      'I am a Computer Science and Engineering undergraduate at Dr. A.P.J. Abdul Kalam Technical University (AKTU), Kanpur, focused on the intersection of systems programming and applied Generative AI.',
+      'Unlike purely frontend wrappers, I enjoy building end-to-end engineering systems: from local, zero-cloud C++17/OpenCV computer vision pipelines (VisionGuard) to fault-tolerant Gemini JSON inference workflows (VayuMitra AI) and real-time voice coaching apps (Aurelius).',
+      'Currently sharpening Data Structures & Algorithms, backend API design, and cloud deployment while targeting Software Engineer (SDE-1), AI Systems, and Backend engineering roles.',
+    ],
+    highlights: [
+      { label: 'Focus', value: 'AI Systems, Backend & Modern C++' },
+      { label: 'Degree', value: 'B.Tech CSE (2024 – 2028) • AKTU' },
+      { label: 'Base', value: 'Kanpur, Uttar Pradesh, India' },
+      { label: 'Contact', value: 'dubeyakshat2511@gmail.com' },
+    ],
     links: {
       github: 'https://github.com/dubeyakshat2511-beep',
       linkedin: 'https://www.linkedin.com/in/akshat-dubey-819934415',
@@ -63,6 +76,16 @@ const PORTFOLIO_DATA = {
       repoUrl: 'https://github.com/dubeyakshat2511-beep/VayuMitra-AI',
     },
     {
+      title: 'VisionGuard',
+      category: 'C++ / Systems',
+      status: 'Core Build',
+      summary:
+        'Real-time computer vision fatigue, drowsiness, and perimeter intrusion monitor engineered in Modern C++17/20 with OpenCV and CMake alongside Python diagnostic fallbacks.',
+      metrics: 'Low-latency local edge inference • Zero cloud dependency',
+      stack: ['Modern C++', 'OpenCV', 'CMake', 'Python'],
+      repoUrl: 'https://github.com/dubeyakshat2511-beep',
+    },
+    {
       title: 'Aurelius',
       category: 'AI Systems',
       status: 'Shipped',
@@ -70,16 +93,6 @@ const PORTFOLIO_DATA = {
         'Personal accountability and habit-tracking web application featuring a LeetCode-style activity heatmap, Supabase backend, and real-time Gemini Multimodal Live voice coaching deployed on Vercel.',
       metrics: 'Real-time voice coaching • Full-stack Vercel deployment',
       stack: ['TypeScript', 'React', 'Supabase', 'Gemini Live API', 'Vercel'],
-      repoUrl: 'https://github.com/dubeyakshat2511-beep',
-    },
-    {
-      title: 'VisionGuard',
-      category: 'C++ / Systems',
-      status: 'Core Build',
-      summary:
-        'Real-time computer vision fatigue, drowsiness, and perimeter intrusion monitor engineered in Modern C++17/20 with OpenCV and CMake alongside Python fallbacks.',
-      metrics: 'Low-latency local edge inference • Zero cloud dependency',
-      stack: ['Modern C++', 'OpenCV', 'CMake', 'Python'],
       repoUrl: 'https://github.com/dubeyakshat2511-beep',
     },
     {
@@ -170,6 +183,9 @@ export default function App() {
           </a>
 
           <nav className="hidden items-center gap-6 font-mono text-xs text-zinc-400 sm:flex">
+            <a href="#about" className="transition hover:text-emerald-400">
+              ./about
+            </a>
             <a href="#projects" className="transition hover:text-emerald-400">
               ./projects
             </a>
@@ -258,6 +274,47 @@ export default function App() {
               <MapPin className="h-3.5 w-3.5 text-zinc-500" />
               {profile.location}
             </span>
+          </div>
+        </section>
+
+        {/* About Me Section */}
+        <section id="about" className="space-y-6 scroll-mt-24">
+          <div>
+            <p className="font-mono text-xs text-emerald-400">
+              ~/profile $ cat about.md
+            </p>
+            <h2 className="mt-1 text-2xl font-bold tracking-tight text-white sm:text-3xl">
+              About <span className="text-emerald-400">Me</span>
+            </h2>
+          </div>
+
+          <div className="grid gap-6 lg:grid-cols-3">
+            <div className="space-y-4 rounded-xl border border-zinc-800/90 bg-zinc-900/70 p-6 lg:col-span-2">
+              {profile.aboutParagraphs.map((para, idx) => (
+                <p key={idx} className="text-sm leading-relaxed text-zinc-300 sm:text-base">
+                  {para}
+                </p>
+              ))}
+            </div>
+
+            <div className="flex flex-col justify-between rounded-xl border border-zinc-800/90 bg-zinc-900/70 p-6 space-y-4">
+              <div className="flex items-center gap-2 font-mono text-xs text-sky-400">
+                <User className="h-4 w-4" />
+                <span>quick_facts.json</span>
+              </div>
+              <dl className="space-y-3">
+                {profile.highlights.map((item) => (
+                  <div key={item.label} className="border-b border-zinc-800/80 pb-2.5 last:border-none last:pb-0">
+                    <dt className="font-mono text-[11px] uppercase text-zinc-500">
+                      {item.label}
+                    </dt>
+                    <dd className="mt-0.5 text-sm font-medium text-zinc-200">
+                      {item.value}
+                    </dd>
+                  </div>
+                ))}
+              </dl>
+            </div>
           </div>
         </section>
 
