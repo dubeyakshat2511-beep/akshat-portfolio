@@ -1,8 +1,8 @@
 ﻿import { useState } from 'react';
 import {
   Terminal,
-  Github,
-  Linkedin,
+  GitBranch,
+  Briefcase,
   ExternalLink,
   Code2,
   Cpu,
@@ -58,8 +58,8 @@ const PORTFOLIO_DATA = {
       { label: 'Contact', value: 'dubeyakshat2511@gmail.com' },
     ],
     links: {
-      github: 'https://github.com/dubeyakshat2511-beep',
-      linkedin: 'https://www.linkedin.com/in/akshat-dubey-819934415',
+      GitBranch: 'https://GitBranch.com/dubeyakshat2511-beep',
+      Briefcase: 'https://www.Briefcase.com/in/akshat-dubey-819934415',
       x: 'https://x.com/itsmedhokla11',
       resume: '/resume.pdf',
     },
@@ -73,7 +73,7 @@ const PORTFOLIO_DATA = {
         'Full-stack hyper-local air quality and winter smog assistant integrating live Open-Meteo PM2.5, PM10, and US AQI telemetry with a Family & Cigarette Exposure profiler, structured Gemini JSON recovery protocols, and a 6-language voice breathing assistant.',
       metrics: 'Structured Gemini JSON • SessionStorage caching & rate-limit fallbacks',
       stack: ['React', 'TypeScript', 'Tailwind CSS', 'Google Gemini API', 'Open-Meteo API', 'Vitest'],
-      repoUrl: 'https://github.com/dubeyakshat2511-beep/VayuMitra-AI',
+      repoUrl: 'https://GitBranch.com/dubeyakshat2511-beep/VayuMitra-AI',
     },
     {
       title: 'VisionGuard',
@@ -83,7 +83,7 @@ const PORTFOLIO_DATA = {
         'Real-time computer vision fatigue, drowsiness, and perimeter intrusion monitor engineered in Modern C++17/20 with OpenCV and CMake alongside Python diagnostic fallbacks.',
       metrics: 'Low-latency local edge inference • Zero cloud dependency',
       stack: ['Modern C++', 'OpenCV', 'CMake', 'Python'],
-      repoUrl: 'https://github.com/dubeyakshat2511-beep',
+      repoUrl: 'https://GitBranch.com/dubeyakshat2511-beep',
     },
     {
       title: 'Aurelius',
@@ -93,7 +93,7 @@ const PORTFOLIO_DATA = {
         'Personal accountability and habit-tracking web application featuring a LeetCode-style activity heatmap, Supabase backend, and real-time Gemini Multimodal Live voice coaching deployed on Vercel.',
       metrics: 'Real-time voice coaching • Full-stack Vercel deployment',
       stack: ['TypeScript', 'React', 'Supabase', 'Gemini Live API', 'Vercel'],
-      repoUrl: 'https://github.com/dubeyakshat2511-beep',
+      repoUrl: 'https://GitBranch.com/dubeyakshat2511-beep',
     },
     {
       title: 'Automated Rural Attendance System',
@@ -103,7 +103,7 @@ const PORTFOLIO_DATA = {
         'End-to-end system architecture and problem analysis for resilient, offline-capable automated attendance tracking tailored for rural educational environments.',
       metrics: 'System design & hardware-software integration architecture',
       stack: ['System Design', 'Embedded C++', 'Arduino IDE', 'DBMS'],
-      repoUrl: 'https://github.com/dubeyakshat2511-beep',
+      repoUrl: 'https://GitBranch.com/dubeyakshat2511-beep',
     },
   ] as Project[],
   stack: [
@@ -121,7 +121,7 @@ const PORTFOLIO_DATA = {
     },
     {
       group: 'DEV, TESTING & HARDWARE',
-      items: ['Git & GitHub', 'Vitest', 'VS Code', 'Arduino IDE', 'Linux / Vercel'],
+      items: ['Git & GitBranch', 'Vitest', 'VS Code', 'Arduino IDE', 'Linux / Vercel'],
     },
   ],
   credentials: [
@@ -238,24 +238,24 @@ export default function App() {
 
           <div className="flex flex-wrap items-center gap-3 pt-2">
             <a
-              href={profile.links.github}
+              href={profile.links.GitBranch}
               target="_blank"
               rel="noreferrer"
               className="inline-flex items-center gap-2 rounded-lg border border-zinc-800 bg-zinc-900 px-4 py-2 font-mono text-xs font-medium text-zinc-200 transition hover:border-zinc-700 hover:bg-zinc-800"
             >
-              <Github className="h-4 w-4 text-emerald-400" />
-              <span>GitHub</span>
+              <GitBranch className="h-4 w-4 text-emerald-400" />
+              <span>GitBranch</span>
               <ArrowUpRight className="h-3.5 w-3.5 text-zinc-500" />
             </a>
 
             <a
-              href={profile.links.linkedin}
+              href={profile.links.Briefcase}
               target="_blank"
               rel="noreferrer"
               className="inline-flex items-center gap-2 rounded-lg border border-zinc-800 bg-zinc-900 px-4 py-2 font-mono text-xs font-medium text-zinc-200 transition hover:border-zinc-700 hover:bg-zinc-800"
             >
-              <Linkedin className="h-4 w-4 text-sky-400" />
-              <span>LinkedIn</span>
+              <Briefcase className="h-4 w-4 text-sky-400" />
+              <span>Briefcase</span>
               <ArrowUpRight className="h-3.5 w-3.5 text-zinc-500" />
             </a>
 
